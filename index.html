@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy Meals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+   
+    <div class="side-menu" id="sideMenu">
+        <div class="menu-content">
+            <h2>Yummy</h2>
+            <ul>
+                <li onclick="showSearch()">Search</li>
+                <li onclick="getCategories()">Categories</li>
+                <li onclick="getAreas()">Area</li>
+                <li onclick="getIngredients()">Ingredients</li>
+                <li onclick="showContact()">Contact Us</li>
+            </ul>
+        </div>
+        <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+
+    
+    <div class="content" id="content">
+        <h1 class="loading">Loading Meals...</h1>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
